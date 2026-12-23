@@ -1,7 +1,6 @@
 #!/bin/bash
 
-# 切换到当前脚本路径
-cd $( cd -- "$( dirname -- "${BASH_SOURCE[0]}" )" &> /dev/null && pwd ) 
+cd -- "$(dirname -- "${BASH_SOURCE[0]}")" || exit 1
 
 . ./dump_fastq.sh
 . ./download_genome.sh
